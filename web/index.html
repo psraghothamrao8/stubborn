@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STUBBORN · it learns from every way you break it</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">STUBBORN</span><span class="tag">it learns from every way you break it</span></div>
+  <div id="mode" class="mode">checking…</div>
+</header>
+
+<main>
+  <section class="stage-wrap">
+    <canvas id="stage" width="1240" height="640"></canvas>
+    <div id="caption" class="caption"></div>
+    <div id="sub" class="sub"></div>
+    <div class="worlds" id="worlds"></div>
+  </section>
+
+  <aside class="margin">
+    <div class="margin-head"><span>its code</span><span id="codeinfo" class="muted"></span></div>
+    <div id="code" class="code"></div>
+    <div id="killnote" class="killnote"></div>
+  </aside>
+</main>
+
+<footer>
+  <div class="tray">
+    <div class="tray-title">sabotage it</div>
+    <div class="tools" id="tools"></div>
+  </div>
+  <div class="panel">
+    <div class="panel-title">this round</div>
+    <div id="round" class="stats"></div>
+  </div>
+  <div class="panel">
+    <div class="panel-title">control: change only its numbers <span class="muted">(same trial budget)</span></div>
+    <div id="numbers" class="stats"></div>
+  </div>
+  <div class="panel wide">
+    <div class="panel-title">Nexus calls <span class="muted">(model named by the API reply)</span></div>
+    <div id="calls" class="calls"></div>
+  </div>
+</footer>
+
+<script src="vendor/planck.js"></script>
+<script src="sim.js"></script>
+<script src="genes.js"></script>
+<script src="evolve.js"></script>
+<script src="art.js"></script>
+<script src="sound.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "stubborn",
+  "version": "1.0.0",
+  "description": "A one-wheel robot that learns from every way you break it. Fireworks Nexus writes its code.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "headless": "node tools/headless.js ledge lockarm anvil"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "planck": "^1.5.1"
+  },
+  "private": true
+}
