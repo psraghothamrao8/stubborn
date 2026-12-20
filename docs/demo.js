@@ -41,9 +41,10 @@
     const rep = st.rep;
     if (rep) {
       st.t += dt;
-      let i = Math.floor(st.t / ft);
+      let i = Math.max(0, Math.floor(st.t / ft) || 0);
       if (i >= rep.frames.length) { i = rep.frames.length - 1; st.hold += dt; if (st.hold > 0.9 && st.done) { const d = st.done; st.done = null; d(); } }
       const f = rep.frames[i];
+      if (!f) { requestAnimationFrame(frame); return; }
       cam.follow(f.bx + 1.2, dt);
       A.drawBackground(ctx, cam, st.attacks, st.t, st.attacks.length ? 'R' + st.attacks.length : '');
       for (let k = 0; k <= i; k++) {
