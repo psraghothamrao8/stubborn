@@ -35,7 +35,7 @@
   }
   let last = performance.now(), boil = 0;
   function frame(now) {
-    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const dt = Math.max(0, Math.min(0.05, (now - last) / 1000)); last = now;
     boil += dt; if (boil > 1 / 12) { boil = 0; window.__boil = (window.__boil + 1) % 1000; }
     const ft = S.DT * 2;
     const rep = st.rep;
