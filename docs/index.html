@@ -45,7 +45,7 @@ main { display:grid; grid-template-columns:1fr 470px; gap:14px; padding:0 22px; 
 .stat b { display:block; font-family:var(--mono); font-size:22px; color:var(--paper); }
 .stat span { font-size:12px; color:var(--muted); }
 .calls { font-family:var(--mono); font-size:11.5px; height:150px; overflow:auto; color:#cfc7b8; }
-.calls div { white-space:nowrap; } .calls .m { color:var(--glass); } .calls .s { color:var(--brass); }
+.calls { overflow-x:hidden; } .calls div { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .calls .m { color:var(--glass); } .calls .s { color:var(--brass); }
 .bar { height:6px; background:#2a2623; border-radius:4px; overflow:hidden; margin-top:8px; } .bar i { display:block; height:100%; width:0; background:var(--glass); transition:width .2s linear; }
 footer { padding:12px 22px 20px; color:var(--muted); font-size:13px; }
 footer a { color:var(--brass); }
